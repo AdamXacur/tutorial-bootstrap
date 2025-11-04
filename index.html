@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial de Bootstrap 5</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>Índice del Tutorial</h2>
+        <ul>
+            <li><a href="#justificacion">1. Justificación</a></li>
+            <li><a href="#instalacion">2. Instalación</a></li>
+            <li><a href="#primeros-pasos">3. Primeros Pasos</a></li>
+            <li><a href="#utilizacion">4. Utilización del Framework</a></li>
+            <li><a href="#funcionamiento">5. Funcionamiento</a></li>
+            <li><a href="#conclusiones">6. Conclusiones</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <header class="main-header">
+            <h1>Tutorial Completo de Bootstrap 5</h1>
+            <p>Una guía de iniciación para construir sitios web modernos y responsivos.</p>
+        </header>
+
+        <section id="justificacion">
+            <h2>1. Justificación del Framework: Bootstrap 5</h2>
+            <p>Bootstrap es el framework de CSS, HTML y JavaScript más popular del mundo para el desarrollo de proyectos web responsivos y orientados a dispositivos móviles.</p>
+            
+            <h3>¿Para qué sirve?</h3>
+            <p>Sirve para acelerar y estandarizar el desarrollo de interfaces de usuario. Proporciona una colección de componentes reutilizables (botones, formularios, menús de navegación, rejillas) y un sistema de diseño predefinido que garantiza la consistencia visual y la correcta visualización en cualquier tamaño de pantalla, desde un teléfono móvil hasta un monitor de escritorio.</p>
+
+            <h3>¿Qué aplicaciones tiene?</h3>
+            <p>Sus aplicaciones son prácticamente ilimitadas en el desarrollo front-end:</p>
+            <ul>
+                <li>Creación de sitios web corporativos y páginas de marketing.</li>
+                <li>Desarrollo de paneles de administración (dashboards).</li>
+                <li>Prototipado rápido de aplicaciones web.</li>
+                <li>Construcción de tiendas online (e-commerce).</li>
+                <li>Creación de blogs y portafolios personales.</li>
+            </ul>
+
+            <h3>¿Sobre qué lenguajes se apoya?</h3>
+            <p>Bootstrap se apoya fundamentalmente en <strong>HTML</strong> para la estructura, <strong>CSS</strong> para el diseño y, opcionalmente, <strong>JavaScript</strong> para componentes interactivos como menús desplegables, modales o carruseles.</p>
+
+            <h3>¿Qué prerrequisitos necesita?</h3>
+            <p>Para utilizar Bootstrap, solo necesitas un conocimiento básico de HTML y CSS. No es necesario ser un experto, ya que el framework está diseñado para ser accesible a desarrolladores de todos los niveles.</p>
+        </section>
+
+        <section id="instalacion">
+            <h2>2. Instalación</h2>
+            
+            <h3>¿Se precisa instalación?</h3>
+            <p>No necesariamente. La forma más rápida y sencilla de empezar a usar Bootstrap es incluirlo a través de una <strong>CDN (Content Delivery Network)</strong>. Esto significa que no necesitas descargar ningún archivo en tu proyecto; simplemente enlazas los archivos de CSS y JavaScript alojados en servidores externos.</p>
+
+            <h3>Pasos para la "Instalación" vía CDN</h3>
+            <p>Para cualquier proyecto HTML, solo necesitas añadir las siguientes líneas en tu archivo <code>.html</code>:</p>
+            <ol>
+                <li><strong>Enlazar la hoja de estilos CSS:</strong> Coloca esta línea dentro de la etiqueta <code>&lt;head&gt;</code> de tu documento.
+                    <pre><code>&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;</code></pre>
+                </li>
+                <li><strong>Enlazar el paquete de JavaScript:</strong> Coloca esta línea justo antes de cerrar la etiqueta <code>&lt;/body&gt;</code>. Es necesario para los componentes interactivos.
+                    <pre><code>&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;</code></pre>
+                </li>
+            </ol>
+            <p>No se necesitan variables de entorno, rutas especiales ni bases de datos. Con estos dos enlaces, tu proyecto ya está listo para usar todos los componentes de Bootstrap.</p>
+        </section>
+
+        <section id="primeros-pasos">
+            <h2>3. Primeros Pasos: El "Hola Mundo"</h2>
+            <p>La mejor forma de verificar que Bootstrap está funcionando es utilizar uno de sus componentes predefinidos. Crearemos un archivo <code>hola.html</code> con una plantilla básica y añadiremos un botón y una alerta de Bootstrap.</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Hola Mundo con Bootstrap&lt;/title&gt;
+    &lt;!-- 1. Enlace al CSS de Bootstrap --&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- 2. Usamos clases de Bootstrap para centrar y anadir espacio --&gt;
+    &lt;div class="container text-center mt-5"&gt;
+        &lt;h1&gt;¡Hola, Mundo!&lt;/h1&gt;
+        
+        &lt;!-- 3. Componente Alerta de Bootstrap --&gt;
+        &lt;div class="alert alert-success" role="alert"&gt;
+            Bootstrap se ha instalado correctamente.
+        &lt;/div&gt;
+        
+        &lt;!-- 4. Componente Boton de Bootstrap --&gt;
+        &lt;button type="button" class="btn btn-primary"&gt;Este es un botón de Bootstrap&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;!-- 5. Enlace al JS de Bootstrap (opcional para este ejemplo) --&gt;
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <p>Si abres este archivo en un navegador, verás el texto centrado, una alerta verde y un botón azul estilizado. Esto confirma que Bootstrap está funcionando.</p>
+        </section>
+
+        <section id="utilizacion">
+            <h2>4. Utilización del Framework: Creando una Aplicación Base</h2>
+            <p>Vamos a crear una aplicación de ejemplo: una página de portafolio simple. Esto nos permitirá ver en acción el sistema de rejilla (grid), las tarjetas (cards) y la barra de navegación (navbar).</p>
+            
+            <h3>¿Cómo empezar a crear una aplicación base?</h3>
+            <p>El núcleo de Bootstrap es su sistema de rejilla, que se basa en 12 columnas. Usamos las clases <code>.container</code>, <code>.row</code> y <code>.col-*</code> para organizar el contenido. A continuación, el código completo para una página de portafolio:</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mi Portafolio&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Barra de Navegacion --&gt;
+    &lt;nav class="navbar navbar-expand-lg navbar-dark bg-dark"&gt;
+        &lt;div class="container"&gt;
+            &lt;a class="navbar-brand" href="#"&gt;Mi Portafolio&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+
+    &lt;!-- Seccion de Bienvenida --&gt;
+    &lt;header class="py-5 text-center bg-light"&gt;
+        &lt;div class="container"&gt;
+            &lt;h1 class="display-4"&gt;ADAM ENRIQUE XACUR LOPEZ&lt;/h1&gt;
+            &lt;p class="lead"&gt;Desarrollador de Software y Entusiasta de la Tecnologia&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Seccion de Proyectos --&gt;
+    &lt;main class="container my-5"&gt;
+        &lt;h2 class="text-center mb-4"&gt;Mis Proyectos&lt;/h2&gt;
+        &lt;div class="row"&gt;
+            &lt;!-- Proyecto 1 --&gt;
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card"&gt;
+                    &lt;img src="https://placehold.co/600x400/3498db/ffffff?text=Proyecto+1" class="card-img-top" alt="Proyecto 1"&gt;
+                    &lt;div class="card-body"&gt;
+                        &lt;h5 class="card-title"&gt;Calculadora TDD&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Una calculadora cientifica desarrollada con Python siguiendo la metodologia TDD.&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;!-- Proyecto 2 --&gt;
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card"&gt;
+                    &lt;img src="https://placehold.co/600x400/2ecc71/ffffff?text=Proyecto+2" class="card-img-top" alt="Proyecto 2"&gt;
+                    &lt;div class="card-body"&gt;
+                        &lt;h5 class="card-title"&gt;Blog Estatico&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Un blog personal creado con HTML y CSS puro, desplegado en Netlify.&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;!-- Proyecto 3 --&gt;
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card"&gt;
+                    &lt;img src="https://placehold.co/600x400/e74c3c/ffffff?text=Proyecto+3" class="card-img-top" alt="Proyecto 3"&gt;
+                    &lt;div class="card-body"&gt;
+                        &lt;h5 class="card-title"&gt;Analisis de Datos&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Exploracion y preprocesamiento de un dataset de precios de carburantes con Python.&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/main&gt;
+
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+            <h3>¿Cómo visualizar los resultados de la ejecución?</h3>
+            <p>Simplemente guarda el código anterior en un archivo (ej. <code>portafolio.html</code>) y ábrelo con cualquier navegador web. Verás una página completa, con una barra de navegación, una cabecera y tres tarjetas de proyecto alineadas horizontalmente en pantallas grandes y apiladas verticalmente en móviles. ¡Todo esto sin escribir una sola línea de CSS personalizado!</p>
+        </section>
+
+        <section id="funcionamiento">
+            <h2>5. Explicación del Funcionamiento del Framework</h2>
+            <p>Bootstrap funciona a través de un sistema de <strong>clases de utilidad</strong>. En lugar de escribir CSS para cada elemento, aplicas clases predefinidas a tus etiquetas HTML, y Bootstrap se encarga del resto.</p>
+
+            <h3>¿Actúa sobre páginas, ficheros, secciones…?</h3>
+            <p>Bootstrap actúa directamente sobre los <strong>elementos HTML</strong> a los que se les aplican sus clases. No depende de una estructura de ficheros específica. Puedes usarlo en un único fichero HTML o en un proyecto complejo con múltiples páginas.</p>
+            <ul>
+                <li><code>.container</code>: Centra y limita el ancho del contenido.</li>
+                <li><code>.row</code>: Crea una fila horizontal para contener columnas.</li>
+                <li><code>.col-md-4</code>: Crea una columna que ocupa 4 de las 12 unidades disponibles en pantallas medianas (md) o superiores. En pantallas más pequeñas, ocupa el 100% del ancho, creando el efecto responsivo.</li>
+                <li><code>.card</code>, <code>.btn</code>, <code>.navbar</code>: Son clases de componentes que aplican un conjunto complejo de estilos para crear elementos visuales completos.</li>
+                <li><code>.mt-5</code>, <code>.py-5</code>, <code>.text-center</code>: Son clases de utilidad para aplicar márgenes, padding y alineación de texto rápidamente.</li>
+            </ul>
+
+            <h3>¿Cómo se editan/modifican los ficheros?</h3>
+            <p>Trabajas directamente en tus archivos <strong>HTML</strong>. La "programación" con Bootstrap consiste en combinar y anidar elementos HTML con las clases adecuadas para construir la interfaz deseada. Si deseas personalizar el diseño (por ejemplo, cambiar los colores primarios), puedes crear tu propia hoja de estilos CSS y enlazarla después de la de Bootstrap para sobreescribir las reglas por defecto.</p>
+        </section>
+
+        <section id="conclusiones">
+            <h2>6. Conclusiones del Tutorial</h2>
+            <p>Este tutorial ha cubierto los fundamentos de Bootstrap 5, desde su justificación y su sencilla instalación hasta la creación de una aplicación de ejemplo funcional. El alcance de esta guía es de <strong>nivel inicial</strong>, diseñado para que un desarrollador con conocimientos básicos de HTML y CSS pueda empezar a construir sitios web modernos en cuestión de minutos.</p>
+            
+            <h3>Objetivos Conseguidos</h3>
+            <p>Al finalizar este tutorial, el usuario ha conseguido:</p>
+            <ul>
+                <li>Comprender el propósito y las ventajas de utilizar un framework CSS como Bootstrap.</li>
+                <li>Integrar Bootstrap en un proyecto web de la forma más rápida posible (vía CDN).</li>
+                <li>Utilizar componentes básicos como botones y alertas para verificar la instalación.</li>
+                <li>Entender y aplicar el sistema de rejilla (grid) para crear layouts responsivos.</li>
+                <li>Construir una página web simple pero completa utilizando componentes complejos como la barra de navegación y las tarjetas.</li>
+                <li>Asimilar el concepto de "clases de utilidad" como pilar del funcionamiento de Bootstrap.</li>
+            </ul>
+            <p>En conclusión, Bootstrap 5 se presenta como una herramienta indispensable para el prototipado rápido y el desarrollo eficiente de interfaces web, democratizando el diseño responsivo y permitiendo a los desarrolladores centrarse en la funcionalidad en lugar de en los detalles del CSS.</p>
+        </section>
+    </main>
+</body>
+</html>
